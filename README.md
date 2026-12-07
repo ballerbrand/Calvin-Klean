@@ -15,8 +15,8 @@ Calvin Klean was built for **CS 262: Software Engineering** at Calvin University
 - Ivan Widjanarko
 - Joshua Park
 - Tyler Bylsma
-- Minji Hur
-- Shemaiah Kamran
+- Minji Hurr
+- Shemiah Kamran
 - Omar Valdez
 
 ## Tech Stack
@@ -69,7 +69,7 @@ Tables: `Dorm`, `Users`, `Machine` (id, type `washer` or `dryer`, availability) 
 ```bash
 cd Service
 npm install
-# add a .env with your PostgreSQL connection settings
+cp .env.example .env   # then fill in your PostgreSQL credentials (never commit .env)
 npm start
 ```
 
